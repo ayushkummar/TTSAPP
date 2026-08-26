@@ -1,0 +1,16 @@
+@import "tailwindcss" ;
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0c0e0f;
+  color: #f57272;
+  font-family: inherit, sans-serif;
+}

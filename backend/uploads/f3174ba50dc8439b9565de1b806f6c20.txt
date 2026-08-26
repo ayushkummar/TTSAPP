@@ -1,0 +1,9 @@
+1
+ DEPARTMENT OF ELECTRICAL AND COMPUTER ENGINEERING IDA Project Report Submitted By Ayush Mishra 40 (2314110902)
+ In partial fulfilment of the requirement For the course of BACHELOR OF TECHNOLOGY In ELECTRICAL AND COMPUTER ENGINEERING Under the guidance of Professor Vinod Karande
+ 2
+ BHARATI VIDYAPEETH (DEEMED TO BE UNIVERSITY) COLLEGE OF ENGINEERING, PUNE- 43 2026-27
+ CERTIFICATE
+ Ther is to certify that the Project Based Learning report titled ”Branking Used in Motors” submitted by, Ayush Mishra to the Bharati Vidyapeeth (Deemed to be University), College of Engineering, Pune - 43 for the award of the degree of BACHELOR OF TECHNOLOGY in Electrical and Computer Engineering is a bonafide record of the PBL work done by them under my supervision. Date: Professor Vinod Karande Place: Pune
+ 3
+ 4
